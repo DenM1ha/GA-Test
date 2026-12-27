@@ -1,6 +1,12 @@
 
 document.addEventListener('DOMContentLoaded', function () {
 
+    const cardBtn = document.querySelector(".card-button")
+
+    cardBtn.addEventListener("click", () => {
+        gtat("event", "card-button-clicked")
+    })
+
     // Universal GA4 event tracking
     function trackEvent(eventName, parameters = {}) {
 
