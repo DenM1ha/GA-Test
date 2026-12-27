@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сучасний демонстраційний сайт для тестування Google Analytics 4.">
+
+    <title>Analytics Lab — GA4 Test Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                Analytics<span>Lab</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#features">Можливості</a>
+                <a href="#about">Про проєкт</a>
+                <a href="#contact">Контакти</a>
+            </div>
+
+            <button class="nav-button" id="navCta">
+                Спробувати
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <main>
+        <section class="hero">
+            <div class="hero-glow"></div>
+
+            <div class="container hero-content">
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    GOOGLE ANALYTICS 4 TEST ENVIRONMENT
+                </div>
+
+                <h1>
+                    Understand your
+                    <span>digital world.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Ласкаво просимо до Analytics Lab —
+                    демонстраційного сайту для тестування
+                    вебаналітики та відстеження поведінки користувачів.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="primary-button" id="heroCta">
+                        Перевірити аналітику
+                        <span>→</span>
+                    </button>
+
+                    <a href="#features" class="secondary-button">
+                        Дізнатися більше
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>GA4</strong>
+                        <span>Analytics</span>
+                    </div>
+
+                    <div>
+                        <strong>100%</strong>
+                        <span>Interactive</span>
+                    </div>
+
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Tracking</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features section" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-label">FEATURES</span>
+                    <h2>Що можна протестувати?</h2>
+                    <p>
+                        Кожна взаємодія із сайтом може створювати
+                        окрему подію в Google Analytics.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Page Views</h3>
+                        <p>
+                            Перевірка реєстрації переглядів сторінок
+                            у Google Analytics.
+                        </p>
+                        <button class="card-button"
+                                data-event="feature_page_views">
+                            Тестувати →
+                        </button>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🖱️</div>
+                        <h3>Button Clicks</h3>
+                        <p>
+                            Відстеження натискань на кнопки
+                            та інтерактивні елементи.
+                        </p>
+                        <button class="card-button"
+                                data-event="feature_button_clicks">
+                            Тестувати →
+                        </button>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <h3>Form Events</h3>
+                        <p>
+                            Перевірка відправлення форм
+                            та взаємодії з користувачем.
+                        </p>
+                        <button class="card-button"
+                                data-event="feature_form_events">
+                            Тестувати →
+                        </button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive section -->
+        <section class="demo-section section" id="about">
+            <div class="container demo-container">
+
+                <div class="demo-text">
+                    <span class="section-label">INTERACTIVE DEMO</span>
+
+                    <h2>
+                        Спробуй взаємодіяти
+                        із сайтом
+                    </h2>
+
+                    <p>
+                        Натисни кнопку нижче. Ми відправимо
+                        спеціальну тестову подію до Google Analytics.
+                    </p>
+
+                    <button class="primary-button" id="testEvent">
+                        Відправити тестову подію →
+                    </button>
+
+                    <p class="event-status" id="eventStatus"
+                       aria-live="polite">
+                        Очікування взаємодії...
+                    </p>
+                </div>
+
+                <div class="demo-visual">
+                    <div class="visual-card">
+                        <span class="visual-icon">✦</span>
+                        <div class="visual-line long"></div>
+                        <div class="visual-line medium"></div>
+                        <div class="visual-line short"></div>
+
+                        <div class="visual-chart">
+                            <span style="height: 35%"></span>
+                            <span style="height: 65%"></span>
+                            <span style="height: 48%"></span>
+                            <span style="height: 85%"></span>
+                            <span style="height: 58%"></span>
+                            <span style="height: 100%"></span>
+                            <span style="height: 75%"></span>
+                        </div>
+
+                        <span class="chart-label">
+                            ANALYTICS ACTIVITY
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact form -->
+        <section class="contact-section section" id="contact">
+            <div class="container contact-container">
+
+                <div class="section-heading">
+                    <span class="section-label">CONTACT</span>
+                    <h2>Протестуй відправлення форми</h2>
+                    <p>
+                        Заповни форму та перевір подію form_submit
+                        у Google Analytics.
+                    </p>
+                </div>
+
+                <form id="testForm" class="contact-form">
+                    <label for="userName">Твоє ім'я</label>
+                    <input
+                        type="text"
+                        id="userName"
+                        placeholder="Наприклад, Олександр"
+                        required
+                    >
+
+                    <label for="userEmail">Email</label>
+                    <input
+                        type="email"
+                        id="userEmail"
+                        placeholder="hello@example.com"
+                        required
+                    >
+
+                    <button type="submit" class="primary-button">
+                        Відправити форму →
+                    </button>
+
+                    <p id="formStatus" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                Analytics<span>Lab</span>
+            </a>
+
+            <p>© 2026 Analytics Lab. Demo website for GA4 testing.</p>
+
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
